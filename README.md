@@ -1,5 +1,7 @@
 # BPN Zoning Guide
 
+> **Moved.** The guide now lives at **[buildphillynow.org/guide](https://buildphillynow.org/guide/)**, in the `guide/` folder of the BuildPhillyNow website repo. bpnguide.netlify.app forwards every old link there. This repo is kept for history only.
+
 A reader reference site covering Philadelphia's zoning, boards, commissions, and development vocabulary. Published by [Build Philly Now](https://buildphillynow.substack.com).
 
 Live at **[bpnguide.netlify.app](https://bpnguide.netlify.app)**.
